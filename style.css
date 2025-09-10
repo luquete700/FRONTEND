@@ -1,0 +1,13 @@
+.box {
+    Width: 200px;
+    height: 210px;
+    background-color: blue;
+    color: white;
+    padding: 20px; /* espaço interno */
+    margin: 15px auto; /*espaço interno*/ /* margin; top-bottom esquerda*/
+    border-radius: 10px; /*bordas arredondadas*/
+    text-align: center;
+    font-size: 18px;
+    color: black;
+    font-family: fantasy;
+}
